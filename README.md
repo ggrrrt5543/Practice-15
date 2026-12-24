@@ -344,7 +344,6 @@ SMTP и пароль администратора задаются в `/etc/sysc
 | Журнал работ и испытаний | [docs/screens & file work №8/file/Журнал_работ_и_испытаний.md](<docs/screens & file work №8/file/Журнал_работ_и_испытаний.md>) |
 | Протокол испытаний | [tests.md](<docs/screens & file work №8/file/tests.md>) |
 | Инструкция заказчику (краткая) | [DOCX](<docs/screens & file work №8/file/Инструкция_заказчику.docx>) / [PDF](<docs/screens & file work №8/file/Инструкция_заказчику.pdf>) |
-| Инструкция заказчику | [DOCX](<docs/screens & file work №8/file/Инструкция_заказчику.docx>) / [PDF](<docs/screens & file work №8/file/Инструкция_заказчику.pdf>) |
 | Снимок состояния стенда | [verification.md](<docs/screens & file work №8/file/verification.md>) |
 | Как запустить стенд | [КАК_ЗАПУСТИТЬ_СТЕНД.md](<КАК_ЗАПУСТИТЬ_СТЕНД.md>) |
 
