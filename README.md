@@ -1,3 +1,7 @@
+![Умный офис — Мониторинг микроклимата и вентиляции](assets/portfolio.svg)
+
+[Профиль](https://github.com/ggrrrt5543)　 /　 [Портфолио](https://ggrrrt5543.github.io/ggrrrt5543/)　 /　 [Обсудить проект](https://github.com/ggrrrt5543/Practice-15/issues)
+
 # SMART-HOME — система мониторинга умного офиса
 
 Учебный проект по ПМ03 «Участие в разработке приложений взаимодействия с интеллектуальными
@@ -340,7 +344,7 @@ SMTP и пароль администратора задаются в `/etc/sysc
 | Журнал работ и испытаний | [docs/screens & file work №8/file/Журнал_работ_и_испытаний.md](<docs/screens & file work №8/file/Журнал_работ_и_испытаний.md>) |
 | Протокол испытаний | [tests.md](<docs/screens & file work №8/file/tests.md>) |
 | Инструкция заказчику (краткая) | [DOCX](<docs/screens & file work №8/file/Инструкция_заказчику.docx>) / [PDF](<docs/screens & file work №8/file/Инструкция_заказчику.pdf>) |
-| Инструкция заказчику (подробная, 17 с.) | [DOCX](<docs/screens & file work №8/file/Инструкция_заказчику_подробная.docx>) / [PDF](<docs/screens & file work №8/file/Инструкция_заказчику_подробная.pdf>) |
+| Инструкция заказчику | [DOCX](<docs/screens & file work №8/file/Инструкция_заказчику.docx>) / [PDF](<docs/screens & file work №8/file/Инструкция_заказчику.pdf>) |
 | Снимок состояния стенда | [verification.md](<docs/screens & file work №8/file/verification.md>) |
 | Как запустить стенд | [КАК_ЗАПУСТИТЬ_СТЕНД.md](<КАК_ЗАПУСТИТЬ_СТЕНД.md>) |
 
